@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "clientinvis",
+  "version": "${version}",
+  "name": "Client Invis + Packet TP",
+  "description": "Client-side visual invisibility plus packet-based forward teleport with configurable keybind.",
+  "authors": ["SWILL"],
+  "license": "MIT",
+  "icon": "assets/clientinvis/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.swill.clientinvis.ClientInvisClient"
+    ]
+  },
+  "mixins": [
+    "clientinvis.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

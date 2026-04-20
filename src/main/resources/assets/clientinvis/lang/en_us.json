@@ -1,0 +1,6 @@
+{
+  "category.clientinvis": "Client Invis",
+  "key.clientinvis.toggle_invis": "Toggle visual invisibility",
+  "key.clientinvis.open_menu": "Open TP menu",
+  "key.clientinvis.teleport": "Packet teleport"
+}
